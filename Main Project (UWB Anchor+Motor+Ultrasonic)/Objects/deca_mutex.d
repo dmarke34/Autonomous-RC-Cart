@@ -1,0 +1,13 @@
+.\objects\deca_mutex.o: platform\deca_mutex.c
+.\objects\deca_mutex.o: .\sdk\decadriver\deca_device_api.h
+.\objects\deca_mutex.o: .\sdk\decadriver\deca_types.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\deca_mutex.o: platform\port.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\PACK\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\TM4C123GH6PM.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include\core_cm4.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include\cmsis_compiler.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include\cmsis_armcc.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\PACK\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\system_TM4C123.h
+.\objects\deca_mutex.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

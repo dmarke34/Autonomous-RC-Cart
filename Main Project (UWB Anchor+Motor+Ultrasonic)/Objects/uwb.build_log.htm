@@ -1,0 +1,208 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.23.0.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Youssef Youssef, CSUF, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.23
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 4 (build 422)
+Assembler:       Armasm.exe V5.06 update 4 (build 422)
+Linker/Locator:  ArmLink.exe V5.06 update 4 (build 422)
+Library Manager: ArmAr.exe V5.06 update 4 (build 422)
+Hex Converter:   FromElf.exe V5.06 update 4 (build 422)
+CPU DLL:         SARMCM3.DLL V5.23
+Dialog DLL:      DCM.DLL V1.15.0.0
+Target DLL:      lmidk-agdi.dll V???
+Dialog DLL:      TCM.DLL V1.27.0.0
+ 
+<h2>Project:</h2>
+C:\Users\wssef\Downloads\Final\UWB1_SDK_Port - Copy\uwb.uvprojx
+Project File Date:  12/08/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 4 (build 422)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'Target 1'
+compiling deca_sleep.c...
+compiling hcsr04.c...
+hcsr04.h(15): warning:  #1-D: last line of file ends without a newline
+  #endif  // HCSR04_H_
+hcsr04.c(61): warning:  #1-D: last line of file ends without a newline
+  }
+hcsr04.c: 2 warnings, 0 errors
+compiling port.c...
+compiling deca_spi.c...
+compiling uart.c...
+uart.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif  // UART_H_
+uart.c: 1 warning, 0 errors
+compiling motor.c...
+motor.h(29): warning:  #1-D: last line of file ends without a newline
+  #endif  // MOTOR_H_
+uart.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif  // UART_H_
+motor.c(133): warning:  #1-D: last line of file ends without a newline
+  }	
+motor.c: 3 warnings, 0 errors
+compiling main.c...
+.\sdk\decadriver\deca_device_api.h(37): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_DEV_ID = 0xDECA0302,      //!< DW3000 (non PDOA) silicon device ID ($$$)
+.\sdk\decadriver\deca_device_api.h(38): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33110_DEV_ID = 0xDECA0304,     //!< QM33110 (non PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(39): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_PDOA_DEV_ID = 0xDECA0312, //!< DW3000 (with PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(40): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33120_PDOA_DEV_ID = 0xDECA0314 //!< QM33120 (with PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(354): warning:  #66-D: enumeration value is out of "int" range
+          DWT_INT_TIMER1_BIT_MASK = 0x80000000UL, //!< TIMER1 expiry
+uart.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif  // UART_H_
+hcsr04.h(15): warning:  #1-D: last line of file ends without a newline
+  #endif  // HCSR04_H_
+motor.h(29): warning:  #1-D: last line of file ends without a newline
+  #endif  // MOTOR_H_
+main.c(134): warning:  #188-D: enumerated type mixed with another type
+    dwt_readrxtimestamp(ts_tab, 0); // Fixed argument
+main.c(244): warning:  #188-D: enumerated type mixed with another type
+main.c(376): warning:  #188-D: enumerated type mixed with another type
+            resp_rx_ts = dwt_readrxtimestamplo32(0);
+main.c(388): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+                ((rtd_init - rtd_resp * (1.0f - clockOffsetRatio)) / 2.0) *
+main.c: 12 warnings, 0 errors
+compiling deca_rsl.c...
+sdk\decadriver\deca_device_api.h(37): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_DEV_ID = 0xDECA0302,      //!< DW3000 (non PDOA) silicon device ID ($$$)
+sdk\decadriver\deca_device_api.h(38): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33110_DEV_ID = 0xDECA0304,     //!< QM33110 (non PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(39): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_PDOA_DEV_ID = 0xDECA0312, //!< DW3000 (with PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(40): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33120_PDOA_DEV_ID = 0xDECA0314 //!< QM33120 (with PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(354): warning:  #66-D: enumeration value is out of "int" range
+          DWT_INT_TIMER1_BIT_MASK = 0x80000000UL, //!< TIMER1 expiry
+sdk\decadriver\deca_rsl.c: 5 warnings, 0 errors
+compiling deca_interface.c...
+sdk\decadriver\deca_device_api.h(37): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_DEV_ID = 0xDECA0302,      //!< DW3000 (non PDOA) silicon device ID ($$$)
+sdk\decadriver\deca_device_api.h(38): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33110_DEV_ID = 0xDECA0304,     //!< QM33110 (non PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(39): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_PDOA_DEV_ID = 0xDECA0312, //!< DW3000 (with PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(40): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33120_PDOA_DEV_ID = 0xDECA0314 //!< QM33120 (with PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(354): warning:  #66-D: enumeration value is out of "int" range
+          DWT_INT_TIMER1_BIT_MASK = 0x80000000UL, //!< TIMER1 expiry
+sdk\decadriver\deca_interface.c: 5 warnings, 0 errors
+compiling qmath.c...
+compiling deca_mutex.c...
+.\sdk\decadriver\deca_device_api.h(37): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_DEV_ID = 0xDECA0302,      //!< DW3000 (non PDOA) silicon device ID ($$$)
+.\sdk\decadriver\deca_device_api.h(38): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33110_DEV_ID = 0xDECA0304,     //!< QM33110 (non PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(39): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_PDOA_DEV_ID = 0xDECA0312, //!< DW3000 (with PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(40): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33120_PDOA_DEV_ID = 0xDECA0314 //!< QM33120 (with PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(354): warning:  #66-D: enumeration value is out of "int" range
+          DWT_INT_TIMER1_BIT_MASK = 0x80000000UL, //!< TIMER1 expiry
+platform\deca_mutex.c: 5 warnings, 0 errors
+assembling startup_TM4C123.s...
+compiling system_TM4C123.c...
+compiling deca_compat.c...
+sdk\decadriver\deca_device_api.h(37): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_DEV_ID = 0xDECA0302,      //!< DW3000 (non PDOA) silicon device ID ($$$)
+sdk\decadriver\deca_device_api.h(38): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33110_DEV_ID = 0xDECA0304,     //!< QM33110 (non PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(39): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_PDOA_DEV_ID = 0xDECA0312, //!< DW3000 (with PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(40): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33120_PDOA_DEV_ID = 0xDECA0314 //!< QM33120 (with PDOA) silicon device ID
+sdk\decadriver\deca_device_api.h(354): warning:  #66-D: enumeration value is out of "int" range
+          DWT_INT_TIMER1_BIT_MASK = 0x80000000UL, //!< TIMER1 expiry
+sdk\decadriver\deca_compat.c: 5 warnings, 0 errors
+compiling dw3000_device.c...
+.\sdk\decadriver\deca_device_api.h(37): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_DEV_ID = 0xDECA0302,      //!< DW3000 (non PDOA) silicon device ID ($$$)
+.\sdk\decadriver\deca_device_api.h(38): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33110_DEV_ID = 0xDECA0304,     //!< QM33110 (non PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(39): warning:  #66-D: enumeration value is out of "int" range
+          DWT_DW3000_PDOA_DEV_ID = 0xDECA0312, //!< DW3000 (with PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(40): warning:  #66-D: enumeration value is out of "int" range
+          DWT_QM33120_PDOA_DEV_ID = 0xDECA0314 //!< QM33120 (with PDOA) silicon device ID
+.\sdk\decadriver\deca_device_api.h(354): warning:  #66-D: enumeration value is out of "int" range
+          DWT_INT_TIMER1_BIT_MASK = 0x80000000UL, //!< TIMER1 expiry
+sdk\decadriver\dw3000\dw3000_device.c(533): warning:  #191-D: type qualifier is meaningless on cast type
+    header[0] = (uint8_t)(((const uint16_t)mode | addr) >>
+sdk\decadriver\dw3000\dw3000_device.c(537): warning:  #191-D: type qualifier is meaningless on cast type
+                  ((const uint16_t)mode &
+sdk\decadriver\dw3000\dw3000_device.c(809): warning:  #191-D: type qualifier is meaningless on cast type
+    dwt_xfer3xxx(dw, regFileID, regOffset, (const uint16_t)sizeof(buf), buf,
+sdk\decadriver\dw3000\dw3000_device.c(835): warning:  #191-D: type qualifier is meaningless on cast type
+    dwt_xfer3xxx(dw, regFileID, regOffset, (const uint16_t)sizeof(buf), buf,
+sdk\decadriver\dw3000\dw3000_device.c(859): warning:  #191-D: type qualifier is meaningless on cast type
+    dwt_xfer3xxx(dw, regFileID, regOffset, (const uint16_t)sizeof(buf), buf,
+sdk\decadriver\dw3000\dw3000_device.c(2265): warning:  #191-D: type qualifier is meaningless on cast type
+        (const uint8_t)config->rxPAC); /* configure PAC size */
+sdk\decadriver\dw3000\dw3000_device.c(8584): warning:  #1207-D: unknown attribute "optimize"
+  static int32_t 
+PTSPEED ull_get_txp_lut(uint8_t channel, uint8_t bias,
+sdk\decadriver\dw3000\dw3000_device.c(8642): warning:  #1207-D: unknown attribute "optimize"
+  static uint8_t 
+PTSPEED ull_check_lut(tx_adj_lut_t ref_lut, uint8_t fr_index,
+sdk\decadriver\dw3000\dw3000_device.c(8685): warning:  #1207-D: unknown attribute "optimize"
+  static int32_t 
+PTSPEED ull_find_best_lut(uint32_t channel,
+sdk\decadriver\dw3000\dw3000_device.c(8778): warning:  #1207-D: unknown attribute "optimize"
+  static int32_t 
+PTSPEED ull_calculate_linear_tx_power(
+sdk\decadriver\dw3000\dw3000_device.c(8826): warning:  #1207-D: unknown attribute "optimize"
+  static int 
+PTSPEED ull_convert_tx_power_to_index(uint32_t channel,
+sdk\decadriver\dw3000\dw3000_device.c(424): warning:  #177-D: function "ull_getrxcode"  was declared but never referenced
+  static inline uint8_t ull_getrxcode(dwchip_t *dw) {
+sdk\decadriver\dw3000\dw3000_device.c(2826): warning:  #177-D: function "ull_readaccdata"  was declared but never referenced
+  static void ull_readaccdata(dwchip_t *dw, uint8_t *buffer, uint16_t length,
+sdk\decadriver\dw3000\dw3000_device.c(2888): warning:  #177-D: function "ull_readcir"  was declared but never referenced
+  static int ull_readcir(dwchip_t *dw, uint32_t *buffer, dwt_acc_idx_e cir_idx,
+sdk\decadriver\dw3000\dw3000_device.c(10035): warning:  #177-D: function "dwt_dbg_fn"  was declared but never referenced
+  static void *dwt_dbg_fn(dwchip_t *dw, dwt_ioctl_e fn, int32_t parm, void *ptr) {
+sdk\decadriver\dw3000\dw3000_device.c: 20 warnings, 0 errors
+linking...
+Program Size: Code=26728 RO-data=1652 RW-data=108 ZI-data=804  
+".\Objects\uwb.axf" - 0 Error(s), 58 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM::CMSIS:CORE:5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.TM4C_DFP.1.1.0.pack
+                Keil::Device:Startup:1.0.1
+                Texas Instruments Tiva C Series Device Support and Examples
+   * Component: Startup Version: 1.0.1
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Target_1
+  C:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+  C:\Keil_v5\ARM\PACK\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+
+   * Component: Keil::Device:Startup:1.0.1
+      Include file:  Device\Include\TM4C123\TM4C123.h
+      Source file:   Device\Source\system_TM4C123.c
+      Source file:   Device\Source\ARM\startup_TM4C123.s
+Build Time Elapsed:  00:00:03
+</pre>
+</body>
+</html>

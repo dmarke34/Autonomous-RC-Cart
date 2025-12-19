@@ -1,0 +1,13 @@
+.\objects\dw3000_device.o: sdk\decadriver\dw3000\dw3000_device.c
+.\objects\dw3000_device.o: .\sdk\decadriver\deca_device_api.h
+.\objects\dw3000_device.o: .\sdk\decadriver\deca_types.h
+.\objects\dw3000_device.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\dw3000_device.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\dw3000_device.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\dw3000_device.o: .\sdk\decadriver\deca_interface.h
+.\objects\dw3000_device.o: .\sdk\decadriver\deca_rsl.h
+.\objects\dw3000_device.o: .\sdk\decadriver\deca_version.h
+.\objects\dw3000_device.o: sdk\decadriver\dw3000\dw3000_deca_regs.h
+.\objects\dw3000_device.o: sdk\decadriver\dw3000\dw3000_deca_vals.h
+.\objects\dw3000_device.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+.\objects\dw3000_device.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h

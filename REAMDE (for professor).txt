@@ -1,0 +1,15 @@
+Our project contains multiple programmable parts, hence, you will notice three separate folders:
+
+1. Main Project
+- This folder contains the code flashed onto the main TM4C123GXL board in the autonomous cart
+- It includes the ported UWB drivers (manually ported from the Nordic nRF52 drivers in the SDK to our Tiva)
+- It also includes the motor code, the code for communicating with the wifi chip, and the ultrasonic sensor code
+
+2. UWB_Tag_Responder
+- This folder contains the code flashed onto the Tiva board connected to the Tag sensor for UWB positioning
+- It includes most of the same ported drivers from the Main Project with a different main.c for the responder
+
+2. Wifi
+- This folder contains the code flashed onto the wifi board (ESP8266)
+- Configures the ESP8266 in SoftAP mode to host a browser-based control interface for the RC cart, accessible at 192.168.4.1.
+- Serves an HTML/JavaScript webpage with buttons for manual directional control and mode selection (Remote / Autonomous)

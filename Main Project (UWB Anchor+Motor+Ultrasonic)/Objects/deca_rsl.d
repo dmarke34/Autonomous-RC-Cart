@@ -1,0 +1,9 @@
+.\objects\deca_rsl.o: sdk\decadriver\deca_rsl.c
+.\objects\deca_rsl.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\deca_rsl.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+.\objects\deca_rsl.o: sdk\decadriver\deca_device_api.h
+.\objects\deca_rsl.o: sdk\decadriver\deca_types.h
+.\objects\deca_rsl.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\deca_rsl.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\deca_rsl.o: sdk\decadriver\deca_rsl.h
+.\objects\deca_rsl.o: .\sdk\decadriver\lib\qmath\include\qmath.h
